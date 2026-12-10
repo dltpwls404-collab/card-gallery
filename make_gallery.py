@@ -65,7 +65,7 @@ def render(decks, title: str, root: Path) -> str:
         "<meta name=viewport content='width=device-width,initial-scale=1'>",
         f"<title>{html.escape(title)}</title><style>{CSS}</style></head><body>",
         f"<header><h1>{html.escape(title)}</h1>",
-        f"<div class=sub>{len(decks)}덱 · 카드 {total}장 · {html.escape(str(root))}</div></header>",
+        f"<div class=sub>{len(decks)}덱 · 카드 {total}장 · {html.escape(root.name)}</div></header>",
     ]
     for name, imgs in decks:
         parts.append(f"<section class=deck><h2>{html.escape(name)} <span>({len(imgs)})</span></h2><div class=grid>")
